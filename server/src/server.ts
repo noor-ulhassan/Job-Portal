@@ -1,9 +1,9 @@
 import { buildApp } from "./app.js";
+import {config} from "./shared/config.js"
 
 
 const app = buildApp();
-const PORT =  3000;
 
-app.listen(PORT, () => {
-    console.log(`Server started on port ${PORT}`);
+app.listen(config.PORT, () => {
+    console.log(`Server started on port ${config.PORT}`);
 });

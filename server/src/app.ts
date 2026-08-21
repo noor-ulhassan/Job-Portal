@@ -1,6 +1,5 @@
 import express from "express";
-
-
+import { config } from "./shared/config.js";
 
 export const buildApp = ()=>{
    
